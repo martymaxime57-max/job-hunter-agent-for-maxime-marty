@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Hunter Agent for Maxime Marty</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero glass">
+      <div class="brand">
+        <img src="/logo.svg" alt="Job Hunter Agent logo" />
+        <div>
+          <p class="eyebrow">Autonomous AI Dashboard</p>
+          <h1>Job Hunter Agent for Maxime Marty</h1>
+        </div>
+      </div>
+      <p class="intro">Scheduled job search assistant using OpenAI ChatGPT API instead of Gemini. It scores matches, suggests CV improvements and drafts cover letters.</p>
+      <div class="metrics">
+        <div><strong id="jobCount">0</strong><span>Jobs scanned</span></div>
+        <div><strong>4x</strong><span>Daily cron</span></div>
+        <div><strong>1-10</strong><span>AI fit score</span></div>
+      </div>
+      <button id="refreshBtn">Run agent now</button>
+    </section>
+
+    <section class="grid">
+      <aside class="glass panel">
+        <h2>Search criteria</h2>
+        <p><b>Keywords:</b> Shopify, web developer, business developer, project manager, legal/business affairs</p>
+        <p><b>Location:</b> Paris / Île-de-France</p>
+        <p><b>Sources:</b> Welcome to the Jungle, JobTeaser, APEC, Cadremploi, Indeed</p>
+        <h2>AI model</h2>
+        <p>OpenAI ChatGPT API with structured JSON evaluator.</p>
+      </aside>
+      <section class="results" id="results"></section>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "job-hunter-agent-for-maxime-marty",
+  "version": "1.0.0",
+  "description": "Autonomous Job Hunter Agent for Maxime Marty using OpenAI ChatGPT API, Vercel Cron and a premium glassmorphism dashboard.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node scripts/run-agent.mjs",
+    "parse:cv": "node scripts/parse-cv.mjs",
+    "agent": "node scripts/run-agent.mjs",
+    "scrape": "node scripts/scrape-jobs.mjs"
+  },
+  "dependencies": {
+    "@vercel/node": "latest",
+    "mammoth": "latest",
+    "openai": "latest",
+    "pdf-parse": "latest"
+  },
+  "devDependencies": {
+    "vercel": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
